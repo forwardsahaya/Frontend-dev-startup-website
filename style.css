@@ -143,3 +143,43 @@ button:hover {
     width: min(620px, 58%);
     padding: 58px 0 24px clamp(32px, 6w, 76px);
 }
+.eyebrow {
+    color: #777e6e;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+.eyebrow span {
+    color: var(--green);
+    font-size: 12px;
+}
+h1, h2, h3, p {
+    margin-top: 0;
+}
+h1, h2, h3 {
+    font-family: "Manrope", sans-serif;
+}
+.hero h1 {
+    font-size: clamp(42px, 5,1vw, 68px);
+    letter-spacing: -3.8px;
+    font-weight: 500;
+    margin: 0 0 18px;
+
+}
+h1 em, h2 em {
+    font-style: normal;
+    color: var(--green);
+
+}
+.hero-copy {
+    max-width: 330px;
+    color: #73796f;
+    font-size: 13px;
+    line-height: 1.65;
+    margin-bottom: 24px; 
+}
