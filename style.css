@@ -183,3 +183,119 @@ h1 em, h2 em {
     line-height: 1.65;
     margin-bottom: 24px; 
 }
+.join-form {
+    display: flex;
+    gap: 8px;
+    width: min(390px, 100%); 
+    margin-bottom: 20px; 
+}
+.join-form input, newsletter-form input {
+    min-width: 0;
+    flex: 1; 
+    border: 1px solid rgba(40, 50, 35, 06);
+    border-radius: 9px;
+    background: rgba(255, 255, 255. .82);
+    padding: 13px 15px;
+    outline: none;
+    font-size: 11px;
+}
+.join-form input:focus , .newsletter-form input:focus{
+    border-color: var(--green);
+}
+.community-proof {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 50px; 
+}
+.avatar-stack {
+    display: flex; 
+    padding-left: 2px;
+}
+.avatar-stack img {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-left: -5px;
+}
+.tiny-leaf{
+    color: var(--green);
+    font-size: 13px;
+}
+.community-proof p {
+    color: #777d74;
+    font-size: 9px;
+    line-height: 1.5;
+    margin: 0 0 0 2px;
+
+}
+.community-proof strong {
+    color: #3f453c;
+    font-weight: 600;
+}
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(90px, 1fr));
+    gap: 9px;
+    max-width: 550px;
+}
+.stat {
+    background: rgba(255, 255, 255, .75);
+    border: 1px solid rgba(40, 50, 35, .04);
+    border-radius: 10px;
+    min-height: 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    backdrop-filter: blur(8px);
+}
+.stat strong {
+    font-family: "Manrope", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #667b56;
+
+}
+.stat span {
+    color: #8a9086;
+    font-size: 9px;
+}
+.stat highlight {
+    background: #f5f8ef;
+
+}
+.hero-side-cards {
+    position: absolute;
+    right: 5%;
+    top: 29%;
+    display: grid;
+    gap: 16px;
+    width: 205px;
+}
+.mini-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, .88);
+    box-shadow: 0 8px 28px rgba(20, 30, 15, .08);
+    backdrop-filter: blur(8px);
+}
+.mini-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #edf2e7;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+.mini-card strong {
+    
+}
