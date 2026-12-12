@@ -564,3 +564,104 @@ mission-intro .eyebrow {
     line-height: 1.55;
     margin-bottom: 12px;
 }
+.newsletter-form {
+    display: flex;
+    background: white;
+    border-radius: 8px;
+    padding: 3px;
+    gap: 2px;
+}
+.newsletter-form input {
+    border: 0;
+    padding: 9px 8px;
+    font-size: 9px;
+    background: transparent;
+}
+.newsletter-form button {
+    border: 0;
+    background: var(--green);
+    color: white;
+    border-radius: 6px;
+    padding: 0 10px;
+    font-size: 9px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+ .newsletter-foot {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 13px;
+    color: #657143;
+    font-size: 8px;
+    line-height: 1.4;
+ }
+ .avatar-stack.small img{
+        width: 24px;
+        height: 24px;
+    }
+.site-footer {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1.2fr 1.2fr 1.2fr;
+    gap: 32px;
+    padding: 12px clamp(28px, 5.5vw, 76px) 42px;
+}
+.footer-brand p {
+    color: #8a9087;
+    font-size: 10px;
+    line-height: 1.65;
+    max-width: 180px;
+    margin-top: 16px;
+}
+.footer-column, .footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+.footer-column h4, footer-social h4 {
+    font-size: 10px;
+    margin: 5px 0 4px;
+}
+.footer-column a {
+    font-size: 9px;
+    color: #858b82;
+}
+.footer-column a:hover {
+color: var(--green);
+}
+.socials {
+    display: flex;
+    gap: 9px;
+}
+.socials a {
+    width: 25px;
+    height: 25px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #eff1ed;
+    color: #737c6c;
+    font-size: 11px;
+    font-weight: 700;
+}
+.footer-social small {
+    color: #a3a8a0;
+    font-size: 8px;
+    margin-top: 12px;
+}
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+    border: 0;
+}
+ 
+@media (max-width: 1050px){
+    .main-nav {gap: 17px;}
+    .hero {min-height: 590px;    }
+    .hero-content {width: 64;}
+}
