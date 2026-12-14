@@ -723,7 +723,58 @@ color: var(--green);
        padding: 40px 24px 30px;
     }  
     .hero h1 {
-        font-size: clamp(43px, 11vw, 58px)
+        font-size: clamp(43px, 11vw, 58px);
+        letter-spacing: -2.8px;
     }  
+    .hero-copy {
+        max-width: 310px;
+    }
+    .community-proof{ margin-bottom: 28px;}
+    .stats{
+        grid-template-columns: repeat(2, 1fr); max-width: 380px;
+    }
+    .hero-side-cards {top: auto; bottom: 24px; left: 22px; width: auto; grid-template-columns: repeat(3, 1fr); gap: 7px;}
+    .mini-card {display: block; padding: 8px; border-radius: 12px;}
+    .mini-icon {width: 32px; height: 32px; font-size: 17px; margin-bottom: 6px;}
+    .margin-card strong {font-size: 8px;}
+    .mini-card p {font-size: 7px;}
+    .watch-link {display: none;}
+    .section-shell {margin: 0 10px 14px; border-radius: 19px; padding: 34px 22px;}
+    .mission {grid-template-columns: 1fr; row-gap: 24px;}
+    .mission{ font-size: 34px;}
+    .mission-cards{gap: 8px;}
+    .mission-card {min-height: 230px; padding: 11px; border-radius: 13px;}
+    .card-copy h3 {font-size: 12px;}
+    .card-copy p{font-size: 8px;}
+    .round-icon{width: 32px; height: 32px; font-size: 17px;}
+    .trusted {flex-wrap: wrap; justify-content: flex-start;}
+    .trusted-lebal{width: 100%;}
+    .trusted span:not(.trusted-label){font-size: 10px;}
+    .initiative-grid{grid-template-columns:1fr 1fr; gap: 12px;}
+    .project-image {height: 165px;}
+    .project-card:nth-child(3){grid-column: 1 / -1;}
+    .project-card:nth-child(3) .project-image{height: 190px;}
+    .initiative-aside{grid-template: 1 / -1; display: block; padding: 15px;}
+    .initiative-aside h2{font-size: 25px;}
+    .newsletter {margin-top: 16px;}
+    .site-footer {grid-template-columns: 1fr 1fr; gap: 26px 18px; padding: 20px 26px 36px;}
+    .footer-brand {grid-column: 1 / -1;}
 
+}
+@media (max-width: 420px){
+    .header-cta {display: none;}
+    .hero {min-height: 825px;}
+    .hero-content { padding-left: 19px; padding-right: 19px;}
+    .hero h1 {font-size: 43px;}
+    .join-form {gap: 5px;}
+    .join-form input {padding: 12px 10px;}
+    .join-form .button {padding: 12px 11px;}
+    .hero-side-cards {left: 12px; right: 12px;}
+    .mini-card{padding: 7px 5px;}
+    .mission-cards {grid-template-columns: 1fr;}
+    .mission-card{min-height: 220px;}
+    .initiative-grid {grid-template-columns: 1fr;}
+    .project-card:nth-child(3) {grid-column: auto;}
+    .project-image, .project-card:nth-child(3) .project-image {height: 205px;}
+    .project-body p {min-height: auto;}
 }
