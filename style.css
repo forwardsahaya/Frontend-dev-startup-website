@@ -104,20 +104,20 @@ p {
     transform: rotate(-10deg);
 }
 
-.main-nav {
+.main .nav {
     display: flex;
     align-items: center;
     gap: clamp(18px, 3vw, 42px);
 }
 
-.main-nav a,
+.main .nav a,
 .text-link {
     font-size: 12px;
     color: #50564e;
     transition: color 0.2s ease;
 }
 
-.main-nav a:hover,
+.main .nav a:hover,
 .text-link:hover {
     color: var(--green-dark);
 }
