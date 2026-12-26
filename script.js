@@ -1,22 +1,25 @@
 const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.main.nav');
-toggle.addEventListener('click', () => {
-  const open = nav.classList.toggle('is-open');
-  toggle.setAttribute('aria-expanded', String(open));
-});
-nav.querySelectorAll('a').forEach(link => 
-  link.addEventListener('click', () => {
-    nav.classList.remove('is-open');
-    toggle.setAttribute('aria-expanded', 'false');
-  }));
-  document.querySelectorAll('.form').forEach(form => form.addEventListener('submit', event => {
-    event.preventDefault();
-    const email = form.querySelector('input[type="email"]');
-    if(email && email.checkValidity()) {
-        const button = form.querySelector('button');
-        const original = button.innerHTML;
-        button.textContent = 'Thank you!';
-        email.value = '';
-        setTimeout(() => button.innerHTML = original, 3000);
+const nav = document.getElementById('main-nav');
+
+if (toggle && nav) {
+  const mobile = window.matchMedia('(max-width: 760px)');
+
+  const setOpen = (open) => {
+    nav.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+  };
+
+  toggle.closest('.site-header').classList.add('menu-ready');
+  toggle.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
+  nav.addEventListener('click', (event) => {
+    if (event.target.closest('a')) setOpen(false);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+      setOpen(false);
+      toggle.focus();
     }
-    }));
+  });
+  mobile.addEventListener('change', () => setOpen(false));
+}
